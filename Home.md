@@ -12,8 +12,6 @@ pip install scikit-learn==1.3.2
 pip install Cython==3.0.5
 
 # Checking ALLEGRO
-$ cd allegro
-# Ensure you are the in appropriate conda environment
 $ python src/main.py --soundcheck
 ```
 
